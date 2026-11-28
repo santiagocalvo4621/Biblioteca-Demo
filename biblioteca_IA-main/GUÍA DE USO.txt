@@ -1,0 +1,87 @@
+# GUÍA DE USO – BIBLIOTECA VIRTUAL
+
+¡Gracias por adquirir esta plantilla!
+
+Esta biblioteca virtual está desarrollada con HTML, CSS y JavaScript. Puedes personalizarla para utilizarla en instituciones educativas, proyectos personales, bibliotecas digitales o catálogos de documentos.
+
+## 1. CONTENIDO DE LA CARPETA
+
+El proyecto contiene los siguientes elementos:
+
+- `index.html`: página principal de la biblioteca.
+- `bienvenida.html`: página de bienvenida.
+- Archivos CSS: contienen los estilos y el diseño visual.
+- Archivos JavaScript: controlan el catálogo, las búsquedas y las funciones.
+- `libros/`: carpeta para almacenar los documentos PDF.
+- `portadas/`: carpeta para almacenar las imágenes de portada.
+
+## 2. CÓMO AGREGAR DOCUMENTOS
+
+Para agregar un documento:
+
+1. Guarda el archivo PDF dentro de la carpeta `libros`.
+2. Guarda su imagen de portada dentro de la carpeta `portadas`.
+3. Abre el archivo JavaScript donde se encuentra el catálogo.
+4. Busca la variable `documentos`.
+5. Agrega un nuevo registro siguiendo este ejemplo:
+
+```javascript
+{
+  titulo: "Nombre del documento",
+  autor: "Nombre del autor",
+  año: 2026,
+  descripcion: "Descripción del contenido.",
+  enlace: "libros/documento.pdf",
+  portada: "portadas/portada.png"
+}
+```
+
+6. Guarda los cambios.
+
+**Importante:** los nombres de los archivos y sus extensiones deben coincidir exactamente con los utilizados en el código.
+
+## 3. CÓMO PERSONALIZAR LA BIBLIOTECA
+
+Puedes modificar:
+
+- El título y los textos de la página.
+- Los colores y estilos mediante CSS.
+- Las imágenes y portadas.
+- Los documentos del catálogo.
+- La información de los autores y las descripciones.
+
+Se recomienda conservar la estructura de carpetas para evitar errores en las rutas.
+
+## 4. CÓMO PROBAR EL PROYECTO
+
+1. Abre la carpeta del proyecto.
+2. Ejecuta la página HTML principal en un navegador.
+3. Comprueba que las imágenes se visualicen correctamente.
+4. Utiliza el buscador para verificar el funcionamiento del catálogo.
+5. Abre algunos documentos para comprobar que los PDF carguen correctamente.
+
+## 5. CÓMO PUBLICAR LA BIBLIOTECA
+
+Puedes publicar tu biblioteca utilizando servicios de alojamiento web como GitHub Pages.
+
+Para ello:
+
+1. Crea una cuenta en GitHub.
+2. Crea un repositorio para tu proyecto.
+3. Sube todos los archivos y carpetas.
+4. Activa GitHub Pages desde la configuración del repositorio.
+5. Espera a que se publique y prueba el enlace generado.
+
+## 6. RECOMENDACIONES
+
+- Conserva una copia de seguridad del proyecto original.
+- Utiliza nombres sencillos para los archivos.
+- Comprueba las rutas después de agregar documentos.
+- Utiliza documentos e imágenes que tengas derecho a distribuir.
+- Si realizas modificaciones, prueba la biblioteca antes de publicarla.
+
+---
+
+**Biblioteca Virtual – Plantilla personalizable**
+
+Desarrollada con HTML, CSS y JavaScript.

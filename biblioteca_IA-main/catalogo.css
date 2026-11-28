@@ -1,0 +1,172 @@
+/* ===== FONDO FUTURISTA (igual login y bienvenida) ===== */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Roboto', sans-serif;
+
+    background: linear-gradient(135deg, #0d1b2a, #1b263b, #2a415d);
+    background-size: cover;
+
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+/* ===== CONTENEDOR GENERAL ===== */
+.catalogo-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+
+    background: rgba(255,255,255,0.08);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    text-align: center;
+    color: #dce8ff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* ===== BUSCADOR FUTURISTA ===== */
+#buscador {
+    display: block;
+    width: 60%;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+
+    padding: 14px 22px;
+    font-size: 18px;
+
+    border: 1px solid rgba(159,192,255,0.4);
+    border-radius: 25px;
+    background: rgba(255,255,255,0.18);
+    color: #dce8ff;
+
+    backdrop-filter: blur(15px);
+    outline: none;
+
+    transition: 0.25s ease;
+}
+
+#buscador:focus {
+    border-color: #9fc0ff;
+    box-shadow: 0 0 12px rgba(159,192,255,0.4);
+}
+
+/* ===== CONTENEDOR DE TARJETAS ===== */
+#catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+/* ===== TARJETA DE DOCUMENTO ===== */
+.documento {
+    width: 250px;
+    height: 460px;
+
+    background: rgba(255,255,255,0.10);
+    border-radius: 15px;
+
+    border: 1px solid rgba(255,255,255,0.20);
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.documento:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.55);
+}
+
+/* ===== IMAGEN ===== */
+.documento .portada {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* ===== TÍTULO DEL DOCUMENTO ===== */
+.documento h3 {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #9fc0ff;
+    text-align: justify;
+}
+
+/* ===== DESCRIPCIÓN ===== */
+.documento p {
+    font-size: 14px;
+    margin: 4px 0;
+    color: #dce3ef;
+    text-align: justify;
+}
+
+/* ===== BOTÓN "VER DOCUMENTO" ===== */
+/* ===== BOTÓN "VER DOCUMENTO" (Mismo estilo que REGRESAR) ===== */
+.documento a {
+    margin-top: auto;
+    padding: 10px 15px;
+
+    background: linear-gradient(135deg, #0d3953,#376580); /* igual al regresar */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+
+    text-align: center;
+    display: block;
+
+    transition: 0.25s ease;
+}
+
+.documento a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(58,166,242,0.6); /* mismo hover */
+}
+
+
+/* ===== BOTON REGRESAR ===== */
+.boton-regresar {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    padding: 10px 15px;
+    background: linear-gradient(135deg, #0d3953,#376580);
+
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+
+    transition: 0.25s ease;
+}
+
+.boton-regresar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(58,166,242,0.6);
+}

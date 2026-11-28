@@ -1,0 +1,131 @@
+/* ===== FONDO FUTURISTA PROFESIONAL (igual al login) ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+
+    background: linear-gradient(135deg, #0d1b2a, #1b263b, #2a415d);
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ===== CONTENEDOR PRINCIPAL (Glass effect como login) ===== */
+.bienvenida-container {
+    width: 750px;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.20);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+    backdrop-filter: blur(12px);
+
+    text-align: center;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== TITULO ===== */
+h1 {
+    margin-bottom: 10px;
+    color: #dce8ff;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* ===== TEXTO PRINCIPAL ===== */
+p {
+    margin-bottom: 25px;
+    color: #e6eef8;
+    font-size: 1.1rem;
+}
+
+/* ===== DESCRIPCIÓN LARGA ===== */
+.descripcion {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #dfe7f5;
+    text-align: justify;
+    line-height: 1.7;
+
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== CITA INFORMATIVA ===== */
+.cita {
+    margin-top: 25px;
+    font-size: 1rem;
+    color: #9fb3c9;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ===== BOTONES PRINCIPALES (igual estilo login) ===== */
+.opciones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* para que no se dañen en pantallas pequeñas */
+
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px;
+    width: 100%;
+    max-width: 300px;
+
+    background: linear-gradient(135deg, #0d3953, #376580);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: 0.25s ease;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.boton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(58,166,242,0.6); 
+}
+
+/* ===== BOTÓN REGRESAR ===== */
+.boton-regresar {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    background: linear-gradient(135deg, #0d3953, #376580);
+    color: white;
+
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.boton-regresar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(58,166,242,0.6); 
+}
+
